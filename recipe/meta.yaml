@@ -1,5 +1,5 @@
 {% set name = "geometamaker" %}
-{% set version = "0.4.0" %}
+{% set version = "0.4.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/geometamaker-{{ version }}.tar.gz
-  sha256: c085f3297ba9cf225cfb9aac6857db258500f7fc8a9ae39bf6949f26662db570
+  sha256: b3438e1be5391b2b4e1c074117134666203be0310f1c6467a23230a39307ad85
 
 build:
   entry_points:
